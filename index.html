@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">  
+<head>    
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Future Careers Of ICT</title>    <style>  
+    * {  
+      box-sizing: border-box;  
+      margin: 0;  
+      padding: 0;  
+    }  
+    html {  
+      scroll-behavior: smooth;  
+    }    
+    body {  
+      font-family: Arial, sans-serif;  
+      background: #f4f8ff;  
+      color: #172033;  
+    }  
+#salary {  
+  padding: 125px 7% 80px;  
+  text-align: center;  
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.55),
+      rgba(0, 0, 20, 0.55)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1787219395359/1000021445.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}  
+#salary h1 {  
+  font-size: 45px;  
+  color:blue;
+  margin-bottom: 15px;  
+}  
+.salary-container {  
+  display: flex;  
+  justify-content: center;  
+  flex-wrap: wrap;  
+  gap: 25px;  
+}  
+.salary-card {  
+  width: 280px;  
+  background: white;  
+  padding: 25px;  
+  border-radius: 18px;  
+  box-shadow:  
+    0 8px 25px rgba(0, 0, 0, 0.08);  
+  transition: 0.3s;  
+}  
+.salary-card:hover {  
+  transform: translateY(-8px);  
+}  
+.salary-rank {  
+  display: inline-block;  
+  padding: 7px 15px;  
+  margin-bottom: 15px;  
+  background: #1769e0;  
+  color: white;  
+  border-radius: 20px;  
+  font-weight: bold;  
+}  
+.salary-card h2 {  
+  color: #1769e0;  
+  font-size: 21px;  
+  margin-bottom: 15px;  
+}  
+.salary-card p {  
+  color: #172033;  
+  font-size: 17px;  
+  font-weight: bold;  
+}  
+  header {
+  width: 100%;
+  height: 75px;
+  background:#172033;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 30px;
+  gap: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.logo {  
+  display: flex;  
+  align-items: center;  
+  gap: 12px;  
+}  
+.logo img {  
+  width: 65px;  
+  height: 65px;  
+  object-fit: cover;  
+  border-radius: 50%;  
+}  
+.logo span {  
+  color: #1769e0;  
+  font-size: 18px;  
+  font-weight: bold;  
+}  
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+nav button {
+  border: none;
+  background: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  padding: 10px 14px;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+nav button:hover {
+  color: #1769e0;
+}
+nav button.active {
+  background: #38bdf8;
+  color: #172033;
+}
+    .page {  
+      display: none;  
+      min-height: 100vh;  
+      padding-top: 75px;  
+      animation: pageIn 0.5s ease;  
+    }  
+    .page.active {  
+      display: block;  
+    }  
+    @keyframes pageIn {  
+      from {  
+        opacity: 0;  
+        transform: translateY(15px);  
+      }  
+      to {  
+        opacity: 1;  
+        transform: translateY(0);  
+      }  
+    }  
+ #home {  
+  min-height: 100vh;  
+  display: none;  
+  align-items: center;  
+  justify-content: center;  
+  text-align: center;  
+  padding: 75px 20px 40px;  
+  background:  
+    linear-gradient(  
+      rgba(0, 0, 20, 0.65),  
+      rgba(0, 0, 20, 0.65)  
+    ),  
+    url("https://uploads.onecompiler.io/44x9yvqk2/1786974439332/1000021256.webp");  
+  background-size: cover;  
+  background-position: center;  
+  background-repeat: no-repeat;  
+}  
+    #home.active {  
+      display: flex;  
+    }  
+    .home-content {  
+      max-width: 850px;  
+    }  
+    .subtitle {  
+      color: white;  
+      font-size: 20px;  
+      font-weight: bold;  
+      letter-spacing: 3px;  
+      margin-bottom: 18px;  
+    }    
+    .home-content h1 {  
+      font-size: 60px;  
+      line-height: 1.1;  
+      color: white;  
+      margin-bottom: 25px;  
+    }  
+    .home-content h1 span {  
+      color: #1769e0;  
+    }  
+    .description {  
+      max-width: 700px;  
+      margin: auto;  
+      color: White;  
+      font-size: 20px;  
+      line-height: 1.7;  
+      margin-bottom: 35px;  
+    }  
+    .explore-btn {  
+      display: inline-block;  
+      padding: 15px 32px;  
+      background: #1769e0;  
+      color: white;  
+      text-decoration: none;  
+      border-radius: 30px;  
+      font-size: 16px;  
+      font-weight: bold;  
+      cursor: pointer;  
+      border: none;  
+      transition: 0.3s;  
+    }  
+    .explore-btn:hover {  
+      background: #0d4fae;  
+      transform: translateY(-3px);  
+    }  
+  .about-btn {  
+  display: block;  
+  margin: 15px auto 0;  
+  padding: 15px 32px;  
+  background: #1769e0;  
+  color: white;  
+  border: 2px solid #1769e0;  
+  border-radius: 30px;  
+  font-size: 16px;  
+  font-weight: bold;  
+  cursor: pointer;  
+  transition: 0.3s;  
+}  
+.about-btn:hover {  
+  background: #1769e0;  
+  color: white;  
+  transform: translateY(-3px);  
+}  
+    #about {  
+      padding: 130px 8% 80px;  
+      text-align: center;  
+      background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.65),
+      rgba(0, 0, 20, 0.65)
+    ),
+    url(https://uploads.onecompiler.io/44x9yvqk2/1786974439332/1000021256.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    }  
+    .about-container {  
+      max-width: 850px;  
+      margin: auto;  
+      color: white;
+    }  
+    #about h1 {  
+      font-size: 45px;  
+      color: White;  
+      margin-bottom: 25px;  
+    }  
+    #about h1 span {  
+      color: #1769e0;  
+    }  
+    #about p {  
+      color: #white;  
+      font-size: 18px;  
+      line-height: 1.8;  
+      margin-bottom: 20px;  
+    }  
+  .back-btn {
+  position: absolute;
+  top: 85px;
+  left: 20px;
+  padding: 10px 18px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 10;
+}
+.back-btn:hover {
+  background: #0d4fae;
+  transform: translateX(-3px);
+}
+  .skills-btn {
+  margin-top: 40px;
+  padding: 15px 32px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.skills-btn:hover {
+  background: #0d4fae;
+  transform: translateY(-3px);
+}
+    #careers {  
+      padding: 125px 7% 80px;  
+      text-align: center;  
+      background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.40),
+      rgba(0, 0, 20, 0.40)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1787219404523/1000021443.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    }  
+  .salary-btn {
+  margin-top: 40px;
+  padding: 15px 32px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.salary-btn:hover {
+  background: #0d4fae;
+  transform: translateY(-3px);
+}
+    #careers h1 {  
+      font-size: 45px;  
+      color: White;  
+      margin-bottom: 15px;  
+    }  
+    #careers h1 span {
+     color: blue;
+    }
+    .career-intro {  
+      color: white;  
+      font-size: 18px;  
+      margin-bottom: 45px;  
+    }  
+    .career-container {  
+      display: flex;  
+      justify-content: center;  
+      flex-wrap: wrap;  
+      gap: 25px;  
+    }  
+    .career-card {  
+      width: 280px;  
+      background: white;  
+      padding: 30px 25px;  
+      border-radius: 18px;  
+      box-shadow:  
+        0 8px 25px rgba(0, 0, 0, 0.08);  
+      transition: 0.3s;  
+    }  
+    .career-card:hover {  
+      transform: translateY(-8px);  
+    }  
+    .career-icon {  
+      font-size: 45px;  
+      margin-bottom: 15px;  
+    }  
+    .career-card h2 {  
+      color: #1769e0;  
+      font-size: 22px;  
+      margin-bottom: 12px;  
+    }  
+    .career-card p {  
+      color: black;  
+      line-height: 1.6;  
+    }   
+      header {  
+        padding: 0 18px;  
+      }  
+      .logo span {  
+        font-size: 14px;  
+      }  
+  @media (max-width: 700px) {
+  header {
+    height: 65px;
+    padding: 5px 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .logo img {
+    width: 45px;
+    height: 45px;
+  }
+  nav {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2px;
+    flex-wrap: nowrap;
+  }
+  nav button {
+    font-size: 11px;
+    padding: 7px 5px;
+    white-space: nowrap;
+  }
+  .page {
+    padding-top: 65px;
+  }
+  #home {
+    padding-top: 65px;
+  }
+}
+      .home-content h1 {  
+        font-size: 42px;  
+      }  
+      .subtitle {  
+        font-size: 16px;  
+        letter-spacing: 2px;  
+      }  
+      .description {  
+        font-size: 16px;  
+      }  
+      #about h1,  
+      #careers h1 {  
+        font-size: 34px;  
+      }  
+      .career-card {  
+        width: 100%;  
+        max-width: 320px;  
+      }  
+      .career-salary {  
+  color: #1769e0;  
+  font-size: 16px;  
+  font-weight: bold;  
+  margin-bottom: 15px;  
+}  
+    #skills {
+  padding: 125px 7% 80px;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.30),
+      rgba(0, 0, 20, 0.30)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1787219592754/1000021446.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.skills-container {
+  max-width: 1000px;
+  margin: auto;
+}
+#skills h1 {
+  font-size: 45px;
+  color: White;
+  margin-bottom: 15px;
+}
+#skills h1 span {
+  color: #1769e0;
+}
+.skills-intro {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color:white;
+}
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+.skill-card {
+  width: 280px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.skill-card:hover {
+  transform: translateY(-8px);
+}
+.skill-card h2 {
+  color: #1769e0;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.skill-card p {
+  color: #172033;
+  line-height: 1.6;
+}
+  .skill-card h3 {
+  color: #102a56;
+  font-size: 16px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.skill-card ol {
+  text-align: left;
+  padding-left: 25px;
+  line-height: 1.8;
+}
+.skill-card li {
+  color: #172033;
+  font-size: 16px;
+}
+  .why-ict-btn {
+  margin-top: 40px;
+  padding: 15px 32px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.why-ict-btn:hover {
+  background: #0d4fae;
+  transform: translateY(-3px);
+}
+  #why-ict {
+  padding: 130px 8% 80px;
+  min-height: 100vh;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.55),
+      rgba(0, 0, 20, 0.55)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1786974439332/1000021256.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.why-ict-container {
+  max-width: 850px;
+  margin: auto;
+  color: white;
+}
+#why-ict h1 {
+  font-size: 45px;
+  color: white;
+  margin-bottom: 30px;
+}
+#why-ict h1 span {
+  color: #1769e0;
+}
+#why-ict p {
+  color: white;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+  .why-ict-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px 0;
+}
+.why-ict-content img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.why-ict-content p {
+  flex: 1;
+  color: white;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: left;
+  margin: 0;
+}
+.why-ict-content.reverse {
+  flex-direction: row;
+}
+  .paragraph-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.paragraph-3 img {
+  width: 350px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.paragraph-3 p {
+  text-align: center;
+}
+  #reference {
+  padding: 125px 7% 80px;
+  min-height: 100vh;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.55),
+      rgba(0, 0, 20, 0.55)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1787219592754/1000021446.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.reference-container {
+  max-width: 1000px;
+  margin: auto;
+}
+#reference h1 {
+  font-size: 45px;
+  color: white;
+  margin-bottom: 15px;
+}
+#reference h1 span {
+  color: #1769e0;
+}
+.reference-intro {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+.reference-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.reference-card {
+  width: 280px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+.reference-card:hover {
+  transform: translateY(-8px);
+}
+.reference-card h2 {
+  color: #1769e0;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.reference-card p {
+  color: #172033;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+.reference-link {
+  display: block;
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  color: #55c7ff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: normal;
+  transition: 0.3s;
+}
+.reference-link:hover {
+  background: #1769e0;
+  color: white;
+}
+.reference-link:hover {
+  background: #0d4fae;
+  transform: translateY(-2px);
+}
+ #reference-btn {
+  display: inline-block;
+  padding: 15px 32px;
+  margin-top: 40px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.reference-btn:hover {
+  background: #0d4fae;
+  transform: translateY(-3px);
+}
+#referenceBtn.active {
+  background: #38bdf8;
+  color: #172033;
+}
+  #salary {
+  position: relative;
+  overflow: hidden;
+}
+.money {
+  position: absolute;
+  bottom: -60px;
+  font-size: 35px;
+  z-index: 1;
+  pointer-events: none;
+  animation: moneyUp 6s linear infinite;
+}
+.money:nth-child(1) {
+  left: 5%;
+  animation-delay: 0s;
+}
+.money:nth-child(2) {
+  left: 18%;
+  animation-delay: 1s;
+}
+.money:nth-child(3) {
+  left: 30%;
+  animation-delay: 2s;
+}
+.money:nth-child(4) {
+  left: 43%;
+  animation-delay: 3s;
+}
+.money:nth-child(5) {
+  left: 57%;
+  animation-delay: 4s;
+}
+.money:nth-child(6) {
+  left: 70%;
+  animation-delay: 5s;
+}
+.money:nth-child(7) {
+  left: 82%;
+  animation-delay: 1.5s;
+}
+.money:nth-child(8) {
+  left: 93%;
+  animation-delay: 3.5s;
+}
+@keyframes moneyUp {
+  0% {
+    bottom: -60px;
+    opacity: 0;
+    transform: translateX(0) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(20px) rotate(10deg);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    bottom: 110%;
+    opacity: 0;
+    transform: translateX(-20px) rotate(-10deg);
+  }
+    }
+/* =========================
+   MEMBERS SECTION
+========================= */
+
+#members {
+  min-height: 100vh;
+  width: 100%;
+  padding: 125px 7% 80px;
+  text-align: center;
+  color: white;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 20, 0.65),
+      rgba(0, 0, 20, 0.65)
+    ),
+    url("https://uploads.onecompiler.io/44x9yvqk2/1786974439332/1000021256.webp");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#members h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+#members h1 span {
+  color: #1769e0;
+}
+
+.members-intro {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.members-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.member-card {
+  width: 100%;
+  padding: 20px 15px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.20);
+
+  transition: 0.3s;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+}
+
+.member-name {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #1769e0;
+  color: white;
+  border-radius: 25px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  margin-bottom: 12px;
+}
+
+.member-card p {
+  color: #172033;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+@media (max-width: 700px) {
+  #members {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 20px 60px;
+    overflow-x: hidden;
+  }
+  #members h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+  }
+  .members-intro {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+  }
+  .members-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+    gap: 15px;
+    margin: 0 auto;
+  }
+  .member-card {
+    width: 100%;
+    max-width: 320px;
+    padding: 18px 15px;
+    margin: 0;
+  }
+  .member-name {
+    font-size: 16px;
+    padding: 9px 20px;
+  }
+  .member-card p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+  </style> 
+ </head>  
+<body>  
+  <header>  
+    <div class="logo">  
+      <img src="https://uploads.onecompiler.io/44x9yvqk2/1786976381861/1000021261.jpg" alt="ICT Logo">  
+    </div>
+    <nav>  
+  <button  
+    id="homeBtn"  
+    class="active"  
+    onclick="showPage('home')">  
+    Home  
+  </button>  
+  <button  
+    id="careersBtn"  
+    onclick="showPage('careers')">  
+    Careers  
+  </button>  
+  <button
+  id="skillsBtn"
+  onclick="showPage('skills')">
+  Skills
+</button>
+  <button  
+   id="salaryBtn"  
+   onclick="showPage('salary')">  
+   Salary  
+  </button>  
+      <button
+  id="referenceBtn"
+  onclick="showPage('reference')">
+  References
+</button>
+  <button
+  id="whyIctBtn" onclick="showPage('why-ict')">
+  Why ICT
+</button>
+</nav>
+  </header>  
+   <section id="home" class="page active">     
+    <div class="home-content"> 
+      <p class="subtitle">  
+        INFORMATION & COMMUNICATION TECHNOLOGY  
+      </p>  <h1>  
+    Future Careers  
+    <span>Of ICT</span>  
+  </h1>  
+  <p class="description">  
+    Discover exciting career opportunities in  
+    Information and Communication Technology  
+    and explore the future of the digital world.  
+  </p>  
+  <button  
+    class="explore-btn"  
+    onclick="showPage('careers')">  
+    Explore Careers  
+   </button>  
+   <button  
+    class="about-btn"  
+      onclick="showPage('about')">  
+     About The Website  
+    </button>  
+    <button
+    class="about-btn"
+    onclick="showPage('members')">
+     Members
+    </button>
+</div>
+  </section>  
+  <section id="about" class="page">
+<button class="back-btn" onclick="showPage('home')">
+  Back
+</button>    
+    <div class="about-container">  
+      <h1>  
+        About <span>The Website</span>  
+      </h1>  
+      <p>  
+    Welcome to Future Career Of ICT.  
+    This website is designed to introduce students  
+    to different career opportunities in the field  
+    of Information and Communication Technology.  
+  </p>  
+  <p>  
+    ICT is an important part of the modern world.  
+    Technology is used in education, business,  
+    communication, entertainment, healthcare,  
+    and many other industries.  
+  </p>  
+  <p>  
+    Through this website, you can discover different  
+    ICT careers and learn about the skills and  
+    responsibilities associated with them.  
+  </p>  
+</div>
+  </section>
+  <section id="members" class="page">
+  <button class="back-btn" onclick="showPage('home')">
+    Back
+  </button>
+  <h1>Our Members
+    <span>GROUP 2</span></h1>
+  <div class="members-container">
+    <div class="member-card">
+      <div class="member-name">Adlawan</div>
+      <p>Leader</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Solis</div>
+      <p>Content Researcher</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Labandero</div>
+      <p>Content Writer</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Alburo</div>
+      <p>HTML/CSS Developer</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Juarez</div>
+      <p>Graphic / Media Designer</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Medida</div>
+      <p>Presenter / Publisher</p>
+    </div>
+    <div class="member-card">
+      <div class="member-name">Toñacao</div>
+      <p>Member</p>
+    </div>
+  </div>
+  </section>
+  <section id="careers" class="page">  
+    <h1>  
+     <button class="back-btn" onclick="showPage('home')">
+   Back
+</button>
+      <div class="">
+    ICT POSSIBLE  
+      <span>JOBS/CAREERS</span>
+      </div>
+  </h1> 
+    <p class="career-intro">  
+    Explore some of the exciting careers  
+    available in ICT.  
+  </p> 
+    <div class="career-container">  
+   <div class="career-card">   
+  <h2>  
+    Web Developer  
+  </h2>  
+  <p>  
+    Creates and maintains websites  
+    and web applications using  
+    programming and web technologies.  
+  </p>  
+  <a  
+    href="https://developer.mozilla.org/"  
+    target="_blank"  
+    class="career-link">  
+     MDN Web Docs   
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    UI/UX Designer  
+  </h2>  
+  <p>  
+    Designs digital interfaces and  
+    focuses on creating useful and  
+    enjoyable experiences for users.  
+  </p>  
+
+  <a  
+    href="https://www.figma.com/"  
+    target="_blank"  
+    class="career-link">  
+    Figma   
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    Cybersecurity Specialist  
+  </h2>  
+    <p>  
+    Helps protect computer systems,  
+    networks, and information from  
+    digital security threats.  
+    </p>  
+  <a  
+    href="https://www.cisa.gov/"  
+    target="_blank"  
+    class="career-link">  
+      CISA   
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    Data Analyst  
+  </h2>  
+   <p>  
+    Examines and interprets data to  
+    help organizations understand  
+    information and make decisions.  
+   </p>  
+  <a  
+    href="https://www.kaggle.com/"  
+    target="_blank"  
+    class="career-link">  
+            Kaggle   
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    Mobile App Developer  
+  </h2>  
+  <p>  
+    Creates applications for  
+    smartphones, tablets, and  
+    other mobile devices.  
+  </p>  
+  <a  
+    href="https://developer.android.com/"  
+    target="_blank"  
+    class="career-link">  
+     Android Developers  
+  </a>  
+</div>  
+<div class="career-card"> 
+  <h2>  
+    Cloud Engineer  
+  </h2>  
+  <p>  
+    Works with cloud-based systems,  
+    services, and digital infrastructure.  
+  </p>  
+  <a  
+    href="https://aws.amazon.com/"  
+    target="_blank"  
+    class="career-link">  
+     AWS   
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    Game Developer  
+  </h2>  
+  <p>  
+    Creates and develops video games by using  
+    programming, game engines, graphics, and  
+    other technologies.  
+  </p>  
+  <a  
+    href="https://unity.com/"  
+    target="_blank"  
+    class="career-link">  
+     Unity  
+  </a>  
+</div>  
+<div class="career-card">  
+  <h2>  
+    Computer Programmer  
+  </h2>  
+  <p>  
+    Writes, tests, and maintains computer programs  
+    using programming languages to create software  
+    and solve problems.  
+  </p>  
+  <a  
+    href="https://www.python.org/"  
+    target="_blank"  
+    class="career-link">  
+    Python 
+  </a>  
+</div>
+    </div>
+    <button class="skills-btn" onclick="showPage('skills')">
+  Skills Needed
+</button>
+  </section>
+<section id="skills" class="page">
+  <button class="back-btn" onclick="showPage('careers')">
+     Back
+  </button>
+  <div class="skills-container">
+    <h1>
+      Skills <span>Needed</span>
+    </h1>
+    <p class="skills-intro">
+      Important skills needed for different ICT careers.
+    </p>
+    <div class="skills-list">
+      <div class="skill-card">
+  <h2>Web Developer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>Problem Solving</li>
+    <li>Creativity</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> UI/UX Designer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Creativity</li>
+    <li>Figma</li>
+    <li>Communication</li>
+    <li>Design</li>
+    <li>User Research</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> Cybersecurity Specialist</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Networking</li>
+    <li>Problem Solving</li>
+    <li>Cybersecurity</li>
+    <li>Attention to Detail</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> Data Analyst</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Data Analysis</li>
+    <li>Mathematics</li>
+    <li>Statistics</li>
+    <li>Excel</li>
+    <li>Critical Thinking</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> Mobile App Developer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Programming</li>
+    <li>Problem Solving</li>
+    <li>UI Design</li>
+    <li>Creativity</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> Cloud Engineer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Cloud Computing</li>
+    <li>Networking</li>
+    <li>Linux</li>
+    <li>Security</li>
+    <li>Problem Solving</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2>Game Developer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Programming</li>
+    <li>Game Design</li>
+    <li>Creativity</li>
+    <li>Graphics</li>
+    <li>Problem Solving</li>
+  </ol>
+</div>
+<div class="skill-card">
+  <h2> Computer Programmer</h2>
+  <h3>Skills Needed:</h3>
+  <ol>
+    <li>Programming</li>
+    <li>Logical Thinking</li>
+    <li>Debugging</li>
+    <li>Algorithms</li>
+    <li>Problem Solving</li>
+  </ol>
+ </div>
+    </div>
+      <button class="salary-btn" onclick="showPage('salary')">
+  Salary
+</button>
+</section>
+    <section id="salary" class="page">
+      <div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+<div class="money">💸</div>
+      <h1>  
+      <button class="back-btn" onclick="showPage('home')">
+   Back
+</button>
+      <h1>
+    ICT CAREER SALARIES  
+  </h1>
+      <p class="career-intro">  
+    Explore the estimated monthly salaries  
+    of different ICT careers in the Philippines.  
+  </p> 
+      <div class="salary-container">  
+    <div class="salary-card">       
+  <span class="salary-rank">#1</span>  
+  <h2>Cloud Engineer</h2>  
+  <p>₱40,000 – ₱150,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#2</span>  
+  <h2>Cybersecurity Specialist</h2>  
+  <p>₱30,000 – ₱120,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#3</span>  
+  <h2>Mobile App Developer</h2>  
+  <p>₱35,000 – ₱100,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#4</span>  
+  <h2>UI/UX Designer</h2>  
+  <p>₱20,000 – ₱100,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#5</span>  
+  <h2>Data Analyst</h2>  
+  <p>₱25,000 – ₱100,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+   <span class="salary-rank">#6</span>  
+  <h2>Web Developer</h2>  
+  <p>₱28,000 – ₱100,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#7</span>  
+  <h2>Game Developer</h2>  
+  <p>₱20,000 – ₱80,000+ / month</p>  
+</div>  
+<div class="salary-card">  
+  <span class="salary-rank">#8</span>  
+  <h2>Computer Programmer</h2>  
+  <p>₱25,000 – ₱70,000+ / month</p>  
+</div>
+      </div>
+ <button id="reference-btn"
+  onclick="showPage('reference')">
+  References
+  </button>
+</section> 
+        <section id="reference" class="page">
+  <button class="back-btn" onclick="showPage('home')">
+    Back
+  </button>
+  <div class="reference-container">
+    <h1>
+      ICT <span>References</span>
+  <a href="https://developer.mozilla.org/"
+     target="_blank"
+     class="reference-link">
+     https://developer.mozilla.org/
+  </a>
+  <a href="https://www.figma.com/"
+     target="_blank"
+     class="reference-link">
+     https://www.figma.com/
+  </a>
+  <a href="https://www.cisa.gov/"
+     target="_blank"
+     class="reference-link">
+     https://www.cisa.gov/
+  </a>
+  <a href="https://www.kaggle.com/"
+     target="_blank"
+     class="reference-link">
+     https://www.kaggle.com/
+  </a>
+  <a href="https://developer.android.com/"
+     target="_blank"
+     class="reference-link">
+     https://developer.android.com/
+  </a>
+  <a href="https://aws.amazon.com/"
+     target="_blank"
+     class="reference-link">
+     https://aws.amazon.com/
+  </a>
+  <a href="https://unity.com/"
+     target="_blank"
+     class="reference-link">
+     https://unity.com/
+  </a>
+  <a href="https://www.python.org/"
+     target="_blank"
+     class="reference-link">
+     https://www.python.org/
+  </a>
+</div>
+    <button class="why-ict-btn" onclick="showPage('why-ict')">
+  Why ICT
+</button>
+  </section>
+      <section id="why-ict" class="page">
+  <button class="back-btn" onclick="showPage('salary')">
+    Back
+  </button>
+<div class="why-ict-container">
+  <h1>
+    Why <span>ICT?</span>
+  </h1>
+  <div class="why-ict-content">
+    <img src="https://uploads.onecompiler.io/44x9yvqk2/1787229929818/1000021463.jpg" alt="ICT Technology">
+    <p>
+      ICT is important for students because it helps them develop digital skills that are useful in learning, communication, and school activities.
+    </p>
+  </div>
+  <div class="why-ict-content reverse">
+    <p>
+      It also encourages creativity and problem-solving because students can create websites, videos, presentations, and other digital projects.
+    </p>
+    <img src="https://uploads.onecompiler.io/44x9yvqk2/1787229986284/1000021462.jpg" alt="ICT Career">
+</div>
+<div class="why-ict-content paragraph-3">
+  <img src="https://uploads.onecompiler.io/44x9yvqk2/1787230052041/1000021464.jpg" alt="Importance of ICT">
+  <p>
+    In this digital era, many jobs and businesses depend on technology, so having ICT knowledge can help students become more prepared for future careers. Learning ICT is good because it allows students to keep up with the fast development of technology, become more confident in using digital tools, and gain skills that can be useful both in school and in their future lives.
+  </p>
+</div>
+  </div>
+</section>
+    <script>  
+    function showPage(pageName) {  
+      const pages =  
+        document.querySelectorAll(".page");  
+      pages.forEach(function(page) {  
+        page.classList.remove("active");  
+      });  
+      document  
+        .getElementById(pageName)  
+        .classList.add("active");  
+      document  
+        .querySelectorAll("nav button")  
+        .forEach(function(button) {  
+          button.classList.remove("active");  
+        });  
+      document  
+        .getElementById(pageName + "Btn")  
+        .classList.add("active");  
+      window.scrollTo({  
+        top: 0,  
+        behavior: "smooth"  
+      });  
+}
+    </script>  
+  </body>  
+</html> 
